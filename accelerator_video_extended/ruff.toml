@@ -1,0 +1,5 @@
+line-length = 130
+
+[lint]
+# Scenes begin with a star import, as is usual with manim. It stays first, so that it can't overwrite names imported after it.
+ignore = ["F403", "F405", "I001"]

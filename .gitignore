@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+.venv/
+
+# Made by build.sh and preview.sh
+build/
+*.mp4

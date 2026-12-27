@@ -1,0 +1,4 @@
+manimgl @ git+https://github.com/3b1b/manim@fafa083a4fb274bba9cabde0b6e2f50ba6da0622
+av  # manim imports it, but doesn't install it
+kokoro-onnx==0.6.1
+soundfile==0.14.0

@@ -1,0 +1,1475 @@
+1
+00:00:01,000 --> 00:00:06,274
+Under the countryside near Geneva, there's a ring twenty-seven kilometers around.
+
+2
+00:00:06,274 --> 00:00:11,056
+And inside it, protons are running laps. Eleven thousand of them, every second.
+
+3
+00:00:12,267 --> 00:00:16,436
+Suppose you raced one of those protons against a beam of light.
+
+4
+00:00:16,436 --> 00:00:20,988
+After one full second, the light has covered about three hundred thousand
+
+5
+00:00:20,988 --> 00:00:21,674
+kilometers.
+
+6
+00:00:21,674 --> 00:00:24,936
+And the proton? It's behind by about three meters.
+
+7
+00:00:26,250 --> 00:00:31,380
+So here's the question. Suppose I hand you a single proton, sitting still. How would
+
+8
+00:00:31,380 --> 00:00:33,028
+you get it going that fast?
+
+9
+00:00:33,933 --> 00:00:38,813
+The nice thing is that, to answer it, you only ever get to use one equation.
+
+10
+00:00:38,813 --> 00:00:42,866
+A charged particle feels a push from an electric field, E.
+
+11
+00:00:42,866 --> 00:00:47,832
+And, if it's already moving, it feels a sideways push from a magnetic field, B.
+
+12
+00:00:47,832 --> 00:00:51,296
+That's the whole toolbox. The rest is using it cleverly.
+
+13
+00:00:52,100 --> 00:00:56,957
+And rather than jump straight to the big ring, let's follow one proton the whole
+
+14
+00:00:56,957 --> 00:00:57,200
+way.
+
+15
+00:00:57,200 --> 00:01:02,437
+It starts in a bottle of hydrogen. It goes through one straight machine, and then
+
+16
+00:01:02,437 --> 00:01:05,152
+four rings, each one bigger than the last.
+
+17
+00:01:05,152 --> 00:01:10,185
+At every stage, something new goes wrong. And most of accelerator physics is about
+
+18
+00:01:10,185 --> 00:01:11,842
+finding the clever way out.
+
+19
+00:01:13,250 --> 00:01:16,809
+So, here's the bottle. Ordinary hydrogen gas.
+
+20
+00:01:16,809 --> 00:01:22,416
+Pull the gas apart, and you get a plasma, a soup of loose protons and electrons. Put
+
+21
+00:01:22,416 --> 00:01:27,289
+a high voltage across the exit, and charged particles come streaming out.
+
+22
+00:01:28,600 --> 00:01:34,168
+At CERN, what comes out these days is slightly odd. It's a proton carrying two
+
+23
+00:01:34,168 --> 00:01:39,379
+electrons, called H minus. Those two electrons look like useless baggage.
+
+24
+00:01:39,379 --> 00:01:43,989
+Remember them, though. They're going to pay off. Until then, I'll just say, proton.
+
+25
+00:01:45,100 --> 00:01:50,331
+Let's look at that first push. Take two metal plates, and put a voltage across them.
+
+26
+00:01:50,331 --> 00:01:55,196
+A proton dropped into the gap gets pushed from one side to the other, and it comes
+
+27
+00:01:55,196 --> 00:01:57,154
+out with more energy than it had.
+
+28
+00:01:57,467 --> 00:02:01,002
+How much more? Just its charge, times the voltage.
+
+29
+00:02:01,002 --> 00:02:04,633
+Cross a gap of one volt, and you gain one electron volt.
+
+30
+00:02:04,933 --> 00:02:10,739
+The protons in the Large Hadron Collider carry almost seven trillion electron volts.
+
+31
+00:02:10,739 --> 00:02:13,988
+So, just build a battery with seven trillion volts, right?
+
+32
+00:02:14,000 --> 00:02:19,119
+The trouble is that long before that, somewhere in the tens of millions of volts,
+
+33
+00:02:19,119 --> 00:02:22,215
+whatever is holding the two sides apart gives up,
+
+34
+00:02:22,215 --> 00:02:23,370
+and you get lightning.
+
+35
+00:02:24,183 --> 00:02:29,536
+So here's a better idea. Take a modest voltage, and reuse it. Bend the path into a
+
+36
+00:02:29,536 --> 00:02:33,649
+loop, and send the proton through the same gap again and again.
+
+37
+00:02:33,950 --> 00:02:39,052
+But with a constant voltage, this can't work. Whatever energy the proton gains
+
+38
+00:02:39,052 --> 00:02:43,827
+crossing the gap, the field outside the gap takes back on the way around.
+
+39
+00:02:43,827 --> 00:02:48,471
+It's like a staircase. You can't walk in a circle, and be going downhill the whole
+
+40
+00:02:48,471 --> 00:02:48,698
+way.
+
+41
+00:02:49,500 --> 00:02:54,148
+The way out is timing. Change the voltage, while the particle is somewhere else.
+
+42
+00:02:57,450 --> 00:03:02,762
+And that's what the first machine does. Line up a row of hollow metal tubes, and
+
+43
+00:03:02,762 --> 00:03:07,410
+connect them, alternately, to the two sides of an oscillating voltage.
+
+44
+00:03:07,410 --> 00:03:12,888
+Inside a tube, there's no electric field at all, so the proton just coasts. The only
+
+45
+00:03:12,888 --> 00:03:14,584
+pushes happen in the gaps.
+
+46
+00:03:15,200 --> 00:03:20,355
+So watch the rhythm. The proton crosses a gap while the field points forward. Then
+
+47
+00:03:20,355 --> 00:03:25,383
+it hides inside a tube, while the field flips. And by the time it comes out, the
+
+48
+00:03:25,383 --> 00:03:27,395
+field is pointing forward again.
+
+49
+00:03:30,800 --> 00:03:36,046
+Notice that the tubes have to get longer. The proton is speeding up, but the beat
+
+50
+00:03:36,046 --> 00:03:37,017
+stays the same,
+
+51
+00:03:37,017 --> 00:03:39,879
+so in each half cycle, it covers more ground.
+
+52
+00:03:41,183 --> 00:03:46,866
+Modern machines mostly swap the tubes for metal cavities, filled with radio waves.
+
+53
+00:03:46,866 --> 00:03:50,054
+But it's the same idea. You're surfing a wave.
+
+54
+00:03:51,467 --> 00:03:56,741
+Now, there's a problem hiding in that picture. A real beam isn't one proton. It
+
+55
+00:03:56,741 --> 00:04:01,682
+comes in bunches, of around a hundred billion, and no two are quite alike.
+
+56
+00:04:01,682 --> 00:04:06,485
+Some of them run a little early. Some run a little late. Over thousands of pushes,
+
+57
+00:04:06,485 --> 00:04:09,063
+why doesn't the whole thing just fall apart?
+
+58
+00:04:09,667 --> 00:04:14,933
+It comes down to a choice. Where on the wave should the ideal proton ride? The
+
+59
+00:04:14,933 --> 00:04:18,984
+obvious answer is the very top, where the push is strongest.
+
+60
+00:04:18,984 --> 00:04:24,057
+But look at its neighbors. Early or late, everyone else gets less than the leader.
+
+61
+00:04:24,057 --> 00:04:27,088
+So anyone who falls behind, keeps falling behind.
+
+62
+00:04:27,700 --> 00:04:31,875
+So instead, ride partway up, while the voltage is still rising.
+
+63
+00:04:31,875 --> 00:04:37,214
+Now a proton that's late arrives when the wave is higher. It gets a bigger push,
+
+64
+00:04:37,214 --> 00:04:38,949
+speeds up, and catches up.
+
+65
+00:04:38,949 --> 00:04:42,156
+And one that's early gets a smaller push, and drops back.
+
+66
+00:04:42,567 --> 00:04:47,455
+Give up a little bit of voltage, and the bunch holds itself together. It's called
+
+67
+00:04:47,455 --> 00:04:48,420
+phase stability.
+
+68
+00:04:48,420 --> 00:04:53,359
+But notice what it relies on. A bigger push has to mean, arriving sooner. That
+
+69
+00:04:53,359 --> 00:04:58,424
+sounds too obvious to mention. Later on, it's going to stop being true, and this
+
+70
+00:04:58,424 --> 00:04:59,943
+whole picture will flip.
+
+71
+00:05:01,350 --> 00:05:06,976
+Out of the linac, the proton's moving at half the speed of light. A straight machine
+
+72
+00:05:06,976 --> 00:05:12,333
+that goes all the way would be absurdly long, so from here on, we go in circles.
+
+73
+00:05:12,333 --> 00:05:13,898
+First up, is the Booster.
+
+74
+00:05:15,600 --> 00:05:18,215
+This is where the magnetic field comes in.
+
+75
+00:05:18,215 --> 00:05:24,022
+Its force is always perpendicular to the velocity. So it never speeds the proton up,
+
+76
+00:05:24,022 --> 00:05:26,442
+or slows it down. It only turns it.
+
+77
+00:05:26,750 --> 00:05:31,276
+A force that's always sideways, with a constant strength, makes a circle.
+
+78
+00:05:31,276 --> 00:05:34,761
+Set it equal to the force that circular motion demands,
+
+79
+00:05:34,761 --> 00:05:40,583
+cancel the velocity, and you're left with a remarkably simple rule. Momentum equals
+
+80
+00:05:40,583 --> 00:05:42,968
+charge, times field, times radius.
+
+81
+00:05:44,083 --> 00:05:49,978
+Now, look at what that means. Every push adds momentum. So if the field stays fixed,
+
+82
+00:05:49,978 --> 00:05:53,837
+the circle has to grow, and the proton spirals outward.
+
+83
+00:05:53,837 --> 00:05:55,098
+That's a cyclotron.
+
+84
+00:05:55,400 --> 00:06:00,414
+But to get all the way to the top, that would take a single magnet more than five
+
+85
+00:06:00,414 --> 00:06:01,404
+kilometers wide.
+
+86
+00:06:01,404 --> 00:06:07,131
+So, turn it around. Keep the radius fixed, and raise the magnetic field, exactly in
+
+87
+00:06:07,131 --> 00:06:08,717
+step with the momentum.
+
+88
+00:06:08,717 --> 00:06:09,967
+That's a synchrotron.
+
+89
+00:06:11,183 --> 00:06:16,405
+It also tells you why there's a chain of rings, and not just one. Put a proton from
+
+90
+00:06:16,405 --> 00:06:21,502
+the linac straight into the LHC, and its magnets would have to run at less than a
+
+91
+00:06:21,502 --> 00:06:23,892
+ten thousandth of their full strength.
+
+92
+00:06:23,892 --> 00:06:29,622
+Down there, the field is far too ragged to steer by. Every ring only works well over
+
+93
+00:06:29,622 --> 00:06:33,442
+a limited range. So each one hands its beam to the next.
+
+94
+00:06:34,850 --> 00:06:39,917
+But how do you fill a ring? You'd like to add new protons, right on top of the ones
+
+95
+00:06:39,917 --> 00:06:41,322
+that are already there.
+
+96
+00:06:41,322 --> 00:06:46,728
+The trouble is, a magnet can't tell them apart. Whatever steers a new proton onto
+
+97
+00:06:46,728 --> 00:06:49,064
+the path, steers an old one off it.
+
+98
+00:06:49,064 --> 00:06:53,986
+It's a deep result, called Liouville's theorem. With magnets alone, you can never
+
+99
+00:06:53,986 --> 00:06:56,112
+pack two beams into the same space.
+
+100
+00:06:56,417 --> 00:07:02,014
+And this is where the baggage pays off. H minus is negative, so a magnet bends it
+
+101
+00:07:02,014 --> 00:07:06,989
+the other way. The two beams can come in from opposite sides, and merge.
+
+102
+00:07:06,989 --> 00:07:12,131
+Right where they overlap, there's a carbon foil, about a thousandth of a millimeter
+
+103
+00:07:12,131 --> 00:07:12,502
+thick.
+
+104
+00:07:12,502 --> 00:07:18,127
+It strips off both electrons. H minus goes in, and a proton comes out, already on
+
+105
+00:07:18,127 --> 00:07:22,780
+the right path. So on the next lap, you can do it again. And again.
+
+106
+00:07:24,283 --> 00:07:30,053
+Alright. The beam's going around. But a proton that's off by even a tiny angle would
+
+107
+00:07:30,053 --> 00:07:33,007
+hit the wall long before finishing the job.
+
+108
+00:07:33,007 --> 00:07:34,040
+We need a lens.
+
+109
+00:07:35,550 --> 00:07:40,854
+The natural choice is a magnet with four poles. At the center, the field is zero.
+
+110
+00:07:40,854 --> 00:07:46,157
+Further out, it gets stronger. So the further a proton strays, the harder it gets
+
+111
+00:07:46,157 --> 00:07:46,943
+pushed back.
+
+112
+00:07:47,750 --> 00:07:53,266
+But there's a cruel twist. Maxwell's equations insist that if this magnet squeezes
+
+113
+00:07:53,266 --> 00:07:54,746
+the beam horizontally,
+
+114
+00:07:54,746 --> 00:07:59,740
+it has to stretch it vertically. Focus one direction, and you always defocus the
+
+115
+00:07:59,740 --> 00:08:00,114
+other.
+
+116
+00:08:00,917 --> 00:08:06,338
+It looks hopeless. Pair a focusing lens with an equally strong defocusing one, and
+
+117
+00:08:06,338 --> 00:08:07,792
+surely the two cancel.
+
+118
+00:08:07,792 --> 00:08:12,765
+But they don't. Follow this proton. By the time it reaches the second lens, it's
+
+119
+00:08:12,765 --> 00:08:16,866
+closer to the axis, where the push is weaker. So the squeeze wins.
+
+120
+00:08:17,367 --> 00:08:21,696
+Now swap the order. The first lens throws the proton outward,
+
+121
+00:08:21,696 --> 00:08:25,622
+right to where the focusing is strongest. And the squeeze wins again.
+
+122
+00:08:26,733 --> 00:08:30,096
+So just alternate them, all the way around the ring.
+
+123
+00:08:30,096 --> 00:08:35,305
+The beam breathes in and out, but it stays together, horizontally and vertically, at
+
+124
+00:08:35,305 --> 00:08:36,173
+the same time.
+
+125
+00:08:38,083 --> 00:08:43,760
+If you follow just one proton through all those lenses, it wiggles from side to
+
+126
+00:08:43,760 --> 00:08:45,772
+side, around the ideal path.
+
+127
+00:08:45,772 --> 00:08:50,927
+And the number of wiggles it makes in one lap has a name. It's called the tune. That
+
+128
+00:08:50,927 --> 00:08:53,197
+one number is about to matter, a lot.
+
+129
+00:08:53,500 --> 00:08:58,871
+There's a better way to look at this. Stand at one spot on the ring. Every time the
+
+130
+00:08:58,871 --> 00:09:03,984
+proton comes past, write down two things. How far off it is, and which way it's
+
+131
+00:09:03,984 --> 00:09:04,501
+heading.
+
+132
+00:09:04,501 --> 00:09:09,595
+Each lap gives you one dot. And with the right scaling, the dots all land on a
+
+133
+00:09:09,595 --> 00:09:15,014
+circle. One lap is one jump around it, and the size of the jump is set by the tune.
+
+134
+00:09:16,017 --> 00:09:21,284
+Do that for the whole beam, and you get a cloud. Lenses can stretch that cloud, and
+
+135
+00:09:21,284 --> 00:09:21,792
+tilt it,
+
+136
+00:09:21,792 --> 00:09:27,013
+but they can never change its area. That area is called the emittance, and it's the
+
+137
+00:09:27,013 --> 00:09:29,215
+real measure of how good a beam is.
+
+138
+00:09:29,215 --> 00:09:32,985
+Let it grow by accident, and no magnet will ever get it back.
+
+139
+00:09:33,900 --> 00:09:39,337
+Only one thing here makes it smaller, and that's the acceleration itself. Every push
+
+140
+00:09:39,337 --> 00:09:44,579
+adds momentum forward, but none sideways. So the angles shrink, and the beam gets
+
+141
+00:09:44,579 --> 00:09:46,132
+thinner, all the way up.
+
+142
+00:09:47,033 --> 00:09:51,859
+And how do you measure a thing like that? One way is almost brutal. You swing a
+
+143
+00:09:51,859 --> 00:09:55,524
+carbon wire, thinner than a hair, straight through the beam,
+
+144
+00:09:55,524 --> 00:10:00,297
+and count what scatters off it. Plot that against the position of the wire, and
+
+145
+00:10:00,297 --> 00:10:02,532
+there it is. The profile of the beam.
+
+146
+00:10:04,033 --> 00:10:08,580
+So now we have a beam that's bent, focused, and measured. Let's break it.
+
+147
+00:10:08,580 --> 00:10:13,928
+No magnet is perfect. Say that somewhere around the ring, there's one small error,
+
+148
+00:10:13,928 --> 00:10:19,145
+and it gives every proton the same tiny kick, on every lap. Does it matter? That
+
+149
+00:10:19,145 --> 00:10:21,167
+depends, entirely, on the tune.
+
+150
+00:10:21,467 --> 00:10:27,123
+Suppose the tune is a whole number. After each lap, the proton comes back at exactly
+
+151
+00:10:27,123 --> 00:10:31,634
+the same point of its wiggle. So every kick adds to the one before.
+
+152
+00:10:31,634 --> 00:10:36,916
+It's like pushing a child on a swing, always at the right moment. No single push is
+
+153
+00:10:36,916 --> 00:10:41,880
+strong, but the swing keeps climbing. That's a resonance. And before long, the
+
+154
+00:10:41,880 --> 00:10:43,217
+proton hits the wall.
+
+155
+00:10:44,033 --> 00:10:49,828
+Now shift the tune by a half. After one lap, the proton comes back upside down. So
+
+156
+00:10:49,828 --> 00:10:53,291
+the same kick that did the damage, now undoes it.
+
+157
+00:10:53,291 --> 00:10:57,893
+Two laps, and you're back where you started. So the whole part of the tune hardly
+
+158
+00:10:57,893 --> 00:11:00,279
+matters here. What counts is the fraction.
+
+159
+00:11:01,083 --> 00:11:06,672
+But whole numbers aren't the only danger. An error in a focusing magnet gives a kick
+
+160
+00:11:06,672 --> 00:11:12,061
+that grows with distance, and changes sign on the other side. So at a half, where
+
+161
+00:11:12,061 --> 00:11:14,855
+the last kick cancelled, this one adds up.
+
+162
+00:11:14,855 --> 00:11:18,193
+And a magnet with six poles does the same thing, at a third.
+
+163
+00:11:20,000 --> 00:11:25,501
+That one is worth seeing. Here's the beam in the same picture as before, lap after
+
+164
+00:11:25,501 --> 00:11:31,003
+lap, in a ring with a six pole magnet. While the tune is far from a third, it just
+
+165
+00:11:31,003 --> 00:11:31,808
+goes around.
+
+166
+00:11:31,808 --> 00:11:36,008
+But bring the tune closer, and the circles bend into a triangle.
+
+167
+00:11:36,008 --> 00:11:41,582
+Inside the triangle, a proton is safe. Outside it, there's no way back. It streams
+
+168
+00:11:41,582 --> 00:11:43,621
+away, along one of three arms.
+
+169
+00:11:44,433 --> 00:11:49,860
+And once you understand it, you can use it. Shrink that triangle slowly, on purpose,
+
+170
+00:11:49,860 --> 00:11:55,093
+and the beam leaks out, a few protons at a time, over several seconds. That's how
+
+171
+00:11:55,093 --> 00:11:59,292
+some experiments get a steady stream, instead of one sharp blast.
+
+172
+00:12:00,800 --> 00:12:06,793
+Now, a real beam has two tunes. One horizontal, one vertical. So put one on each
+
+173
+00:12:06,793 --> 00:12:11,213
+axis, and draw a line for every combination that resonates.
+
+174
+00:12:11,213 --> 00:12:16,091
+You get this web. And running a ring means finding a gap in the web, and staying
+
+175
+00:12:16,091 --> 00:12:16,700
+inside it.
+
+176
+00:12:17,117 --> 00:12:22,341
+That would be easy, if the beam were just one point on this map. But protons repel
+
+177
+00:12:22,341 --> 00:12:23,042
+each other.
+
+178
+00:12:23,042 --> 00:12:28,390
+Inside a bunch, that repulsion pushes outward. So it works against the lenses, and
+
+179
+00:12:28,390 --> 00:12:33,739
+it lowers the tune. The protons near the middle feel it most, the ones at the edge
+
+180
+00:12:33,739 --> 00:12:34,391
+the least.
+
+181
+00:12:34,391 --> 00:12:39,300
+So the point becomes a smear. Pack the beam too tightly, and the smear reaches
+
+182
+00:12:39,300 --> 00:12:40,496
+across those lines.
+
+183
+00:12:41,500 --> 00:12:46,952
+The good news is that this fades with energy. Charges moving side by side also
+
+184
+00:12:46,952 --> 00:12:52,822
+attract each other, magnetically, like two parallel wires. And close to the speed of
+
+185
+00:12:52,822 --> 00:12:55,478
+light, those two forces almost cancel.
+
+186
+00:12:55,478 --> 00:13:00,272
+So the danger is worst right at the start. And that's why the Booster isn't one
+
+187
+00:13:00,272 --> 00:13:04,943
+ring. It's four of them, stacked, and each one carries a quarter of the beam.
+
+188
+00:13:06,650 --> 00:13:11,836
+Next stop. The Proton Synchrotron, four times bigger. It's been running since
+
+189
+00:13:11,836 --> 00:13:13,183
+nineteen fifty-nine.
+
+190
+00:13:14,283 --> 00:13:19,184
+To get there, the beam has to jump from one ring to the other, and that takes two
+
+191
+00:13:19,184 --> 00:13:19,668
+magnets.
+
+192
+00:13:19,668 --> 00:13:24,760
+The first is called a kicker. It does nothing at all, until the last lap. Then it
+
+193
+00:13:24,760 --> 00:13:29,914
+switches on, in less than a millionth of a second, in the gap between two bunches.
+
+194
+00:13:29,914 --> 00:13:35,123
+It only gives a small nudge. Just enough to carry the beam past a thin metal wall,
+
+195
+00:13:35,123 --> 00:13:38,172
+where a second magnet is waiting to bend it out.
+
+196
+00:13:39,483 --> 00:13:44,828
+The landing matters too. The beam arrives as a cloud, with some shape. If that shape
+
+197
+00:13:44,828 --> 00:13:47,437
+fits the new ring, it just keeps turning.
+
+198
+00:13:47,437 --> 00:13:52,524
+If it doesn't fit, it tumbles. And because the outer protons turn at a slightly
+
+199
+00:13:52,524 --> 00:13:57,546
+different rate, the cloud winds itself up, and smears out. Same protons, but a
+
+200
+00:13:57,546 --> 00:13:59,992
+bigger emittance. And there's no undo.
+
+201
+00:14:01,700 --> 00:14:07,628
+Now we come to that promise I made. At first, adding energy makes a proton faster.
+
+202
+00:14:07,628 --> 00:14:12,530
+But as it closes in on the speed of light, the curve flattens out. The energy can
+
+203
+00:14:12,530 --> 00:14:14,891
+keep climbing forever. The speed can't.
+
+204
+00:14:15,700 --> 00:14:21,416
+Jump ahead, to a proton entering the LHC. It's already at ninety nine point nine
+
+205
+00:14:21,416 --> 00:14:24,702
+nine nine eight percent of the speed of light.
+
+206
+00:14:24,702 --> 00:14:30,313
+The machine then multiplies its energy by fifteen, and the proton gains a measly two
+
+207
+00:14:30,313 --> 00:14:32,584
+parts in a million of extra speed.
+
+208
+00:14:33,400 --> 00:14:38,290
+So from here on, what you're really adding isn't speed. It's energy, and momentum.
+
+209
+00:14:39,700 --> 00:14:45,014
+And that changes the race. Take two protons in a ring, one with a little extra
+
+210
+00:14:45,014 --> 00:14:50,600
+energy. It's faster. But the magnets also bend it less, so it swings wide, and has
+
+211
+00:14:50,600 --> 00:14:51,554
+further to go.
+
+212
+00:14:51,554 --> 00:14:56,301
+At low energy, speed wins. The extra energy gets it home early.
+
+213
+00:14:56,301 --> 00:15:01,715
+At high energy, there's no speed left to gain. All that's left is the longer path.
+
+214
+00:15:01,715 --> 00:15:04,950
+So now, the one with more energy comes home late.
+
+215
+00:15:05,767 --> 00:15:10,606
+Somewhere in between, the two effects cancel exactly. That point is called
+
+216
+00:15:10,606 --> 00:15:11,325
+transition.
+
+217
+00:15:11,325 --> 00:15:16,679
+In the Proton Synchrotron, it comes at about six billion electron volts, partway
+
+218
+00:15:16,679 --> 00:15:17,884
+through the climb.
+
+219
+00:15:19,300 --> 00:15:24,071
+So let's go back to the wave, and see what that does. This time, we're above
+
+220
+00:15:24,071 --> 00:15:24,761
+transition.
+
+221
+00:15:24,761 --> 00:15:30,335
+The ideal proton arrives right here, on every lap, and gets exactly the push it
+
+222
+00:15:30,335 --> 00:15:30,758
+needs.
+
+223
+00:15:30,967 --> 00:15:35,778
+Now take one with slightly too much energy. It's already moving at close to the
+
+224
+00:15:35,778 --> 00:15:38,519
+speed of light, so it barely goes any faster.
+
+225
+00:15:38,519 --> 00:15:43,311
+What it does do is swing a little wider through the magnets, take a longer path, and
+
+226
+00:15:43,311 --> 00:15:44,052
+show up late.
+
+227
+00:15:44,052 --> 00:15:49,218
+And it already has too much. So late should mean a smaller push. That's the falling
+
+228
+00:15:49,218 --> 00:15:50,276
+side of the wave.
+
+229
+00:15:50,583 --> 00:15:55,829
+A proton with too little energy does the opposite. It cuts the corner, shows up
+
+230
+00:15:55,829 --> 00:15:57,821
+early, and gets a bigger push.
+
+231
+00:15:57,821 --> 00:16:02,889
+So the errors still correct themselves. But only on this side. The safe side of the
+
+232
+00:16:02,889 --> 00:16:03,988
+wave has switched.
+
+233
+00:16:05,500 --> 00:16:11,635
+Here's the same thing for a whole bunch. Sideways, how late each proton is. Upwards,
+
+234
+00:16:11,635 --> 00:16:17,404
+how much extra energy it has. This is below transition, riding the rising side.
+
+235
+00:16:17,404 --> 00:16:22,660
+The whole bunch turns, around the ideal proton in the middle. Early, slow, late,
+
+236
+00:16:22,660 --> 00:16:24,171
+fast, and around again.
+
+237
+00:16:25,683 --> 00:16:28,678
+Now cross transition, and do nothing about it.
+
+238
+00:16:28,678 --> 00:16:33,100
+The very same wave that was holding the bunch together, now tears it apart.
+
+239
+00:16:34,517 --> 00:16:39,773
+So right at that moment, the machine has to jump. In a fraction of a millisecond,
+
+240
+00:16:39,773 --> 00:16:44,251
+the wave slides over, and the bunch finds itself on the falling side.
+
+241
+00:16:44,251 --> 00:16:48,578
+And it holds. The only difference is, that it's now turning the other way.
+
+242
+00:16:50,183 --> 00:16:55,730
+That curve is the edge of the safe zone. It's called a bucket. Protons inside it are
+
+243
+00:16:55,730 --> 00:16:58,174
+trapped. The ones outside, slip away.
+
+244
+00:16:58,174 --> 00:17:02,948
+So a beam doesn't come in bunches because somebody chopped it up. The wave itself
+
+245
+00:17:02,948 --> 00:17:03,950
+does the herding.
+
+246
+00:17:06,067 --> 00:17:11,162
+And once you can shape the bucket, you can do something that looks like a magic
+
+247
+00:17:11,162 --> 00:17:16,257
+trick. The LHC wants its bunches just twenty-five billionths of a second apart.
+
+248
+00:17:16,257 --> 00:17:17,805
+These are much too long.
+
+249
+00:17:17,805 --> 00:17:23,118
+So slowly, fade in a second wave, at twice the frequency. One valley turns into two.
+
+250
+00:17:23,118 --> 00:17:28,305
+And if you're patient, the bunch parts down the middle, without spilling anything.
+
+251
+00:17:28,305 --> 00:17:33,561
+Split it in three, then in two, and in two again, and one bunch from the Booster has
+
+252
+00:17:33,561 --> 00:17:34,437
+become twelve.
+
+253
+00:17:36,150 --> 00:17:42,076
+Now, the Super Proton Synchrotron. Seven kilometers around. And here, I have to own
+
+254
+00:17:42,076 --> 00:17:43,718
+up to a simplification.
+
+255
+00:17:43,718 --> 00:17:49,350
+So far, every proton has only felt the machine. But a bunch is a hundred billion
+
+256
+00:17:49,350 --> 00:17:53,504
+charges, moving together. So the beam can also feel itself.
+
+257
+00:17:54,417 --> 00:17:59,743
+As a bunch flies along, it drags a mirror image of itself through the metal of the
+
+258
+00:17:59,743 --> 00:18:02,860
+pipe. Where the pipe is smooth, that's harmless.
+
+259
+00:18:02,860 --> 00:18:08,124
+But at every step, every gap, every cavity, some of that field gets left behind,
+
+260
+00:18:08,124 --> 00:18:10,690
+still ringing, like the wake of a boat.
+
+261
+00:18:10,690 --> 00:18:13,396
+And whatever comes next, has to ride through it.
+
+262
+00:18:15,700 --> 00:18:20,701
+So, say one bunch is a hair off center. Its wake is a bit off center too, and it
+
+263
+00:18:20,701 --> 00:18:25,952
+nudges the next bunch. That one swings a little further, and leaves a stronger wake.
+
+264
+00:18:25,952 --> 00:18:31,443
+And in a ring, the last wake reaches the first bunch again. The loop is closed. So a
+
+265
+00:18:31,443 --> 00:18:36,803
+wiggle that starts out too small to see, grows, and grows, until the beam is gone.
+
+266
+00:18:37,517 --> 00:18:42,695
+That's an instability. And it's not the same thing as a resonance. Nothing in the
+
+267
+00:18:42,695 --> 00:18:48,001
+machine has to be wrong. It's feedback, like a microphone held too close to its own
+
+268
+00:18:48,001 --> 00:18:48,513
+speaker.
+
+269
+00:18:48,513 --> 00:18:53,873
+And it sets a limit. Below a certain number of protons, nothing happens. Above it,
+
+270
+00:18:53,873 --> 00:18:55,507
+the beam destroys itself.
+
+271
+00:18:57,017 --> 00:19:02,288
+It can even happen inside a single bunch. The head leaves a wake, and the tail gets
+
+272
+00:19:02,288 --> 00:19:02,732
+shaken.
+
+273
+00:19:02,732 --> 00:19:07,967
+But remember, protons turn around inside the bunch. A little later, the tail has
+
+274
+00:19:07,967 --> 00:19:10,911
+become the head, and now it does the shaking.
+
+275
+00:19:10,911 --> 00:19:16,023
+Think of the swing again. Push slightly ahead of the motion, and it builds up. Push
+
+276
+00:19:16,023 --> 00:19:21,074
+slightly behind, and it dies away. So what matters is the timing, and here, that's
+
+277
+00:19:21,074 --> 00:19:23,537
+set by how the tune changes with energy.
+
+278
+00:19:24,250 --> 00:19:29,917
+That's called chromaticity, and it's just what it sounds like. A glass lens bends
+
+279
+00:19:29,917 --> 00:19:35,375
+red and blue light by different amounts. And a magnetic lens bends high energy
+
+280
+00:19:35,375 --> 00:19:40,832
+protons less. Left alone, at high energy, that gives exactly the wrong timing.
+
+281
+00:19:40,832 --> 00:19:46,146
+So you need a lens that gets stronger, for protons with more energy. And it turns
+
+282
+00:19:46,146 --> 00:19:49,951
+out you've already met it. It's the magnet with six poles.
+
+283
+00:19:49,951 --> 00:19:55,391
+Put it where the beam is spread out by energy, and it does precisely that. The same
+
+284
+00:19:55,391 --> 00:20:00,700
+magnet that feeds a resonance, also cures an instability. So you use just enough.
+
+285
+00:20:02,217 --> 00:20:07,502
+There are other ways to fight back. One is to let the protons disagree. Give each a
+
+286
+00:20:07,502 --> 00:20:12,851
+slightly different tune, and a shared wiggle falls out of step, and fades by itself.
+
+287
+00:20:12,851 --> 00:20:17,601
+Another, is to fight feedback with feedback. Measure the bunch on one side of the
+
+288
+00:20:17,601 --> 00:20:20,885
+ring, send the signal ahead, and kick it back into line.
+
+289
+00:20:22,100 --> 00:20:27,364
+And then there's one nobody would guess. A stray electron in the pipe gets yanked
+
+290
+00:20:27,364 --> 00:20:32,758
+across by a passing bunch. It slams into the wall, and knocks out two more. And the
+
+291
+00:20:32,758 --> 00:20:35,812
+next bunch arrives just in time to do it again.
+
+292
+00:20:35,812 --> 00:20:41,178
+Within a single train of bunches, the pipe fills up with a cloud of electrons, that
+
+293
+00:20:41,178 --> 00:20:43,570
+shakes the beam, and heats the walls.
+
+294
+00:20:43,570 --> 00:20:48,838
+One cure is to run the beam anyway, for days, until the electrons have scrubbed the
+
+295
+00:20:48,838 --> 00:20:51,694
+walls so clean, that they stop giving any up.
+
+296
+00:20:53,600 --> 00:20:58,967
+And that brings us to the big one. Twenty-seven kilometers around, a hundred meters
+
+297
+00:20:58,967 --> 00:20:59,743
+underground.
+
+298
+00:21:00,750 --> 00:21:05,958
+The first thing that goes in isn't the real beam. It's a single faint bunch, called
+
+299
+00:21:05,958 --> 00:21:10,726
+the pilot. Screens light up where it passes, and show whether it's on track.
+
+300
+00:21:10,726 --> 00:21:15,841
+Only when that one gets around cleanly, does the rest follow. Train after train,
+
+301
+00:21:15,841 --> 00:21:19,870
+until there are more than two thousand bunches, going each way.
+
+302
+00:21:20,983 --> 00:21:26,495
+Two beams, with the same charge, running in opposite directions. To bend them both
+
+303
+00:21:26,495 --> 00:21:30,528
+around the same ring, you need two opposite magnetic fields.
+
+304
+00:21:30,528 --> 00:21:36,515
+So every magnet has two pipes, side by side, in one block of iron. The field points
+
+305
+00:21:36,515 --> 00:21:38,896
+up in one, and down in the other.
+
+306
+00:21:38,896 --> 00:21:43,735
+There are twelve hundred and thirty two of these. Each one is fifteen meters long,
+
+307
+00:21:43,735 --> 00:21:46,803
+and turns the beam by less than a third of a degree.
+
+308
+00:21:48,017 --> 00:21:53,313
+To reach eight tesla, the coils carry almost twelve thousand amps. An ordinary
+
+309
+00:21:53,313 --> 00:21:56,505
+copper cable of that size would simply burn up.
+
+310
+00:21:56,505 --> 00:22:01,932
+So these are superconducting, and they sit in liquid helium, at one point nine
+
+311
+00:22:01,932 --> 00:22:06,107
+degrees above absolute zero. That's colder than outer space.
+
+312
+00:22:07,417 --> 00:22:13,270
+Those pipes also have to be empty. A beam goes around for ten hours or more, and in
+
+313
+00:22:13,270 --> 00:22:19,053
+that time, each proton covers ten billion kilometers. That's to Neptune, and back.
+
+314
+00:22:19,053 --> 00:22:24,851
+Any stray gas molecule along the way is a chance to lose it. So the pressure inside
+
+315
+00:22:24,851 --> 00:22:28,763
+is around ten trillion times lower than the air outside.
+
+316
+00:22:28,763 --> 00:22:33,991
+And here, the cold helps again. Most of the gas that's left simply freezes onto the
+
+317
+00:22:33,991 --> 00:22:34,369
+walls.
+
+318
+00:22:35,883 --> 00:22:41,322
+Now, remember our rule. At the LHC, the magnets top out around eight tesla.
+
+319
+00:22:41,322 --> 00:22:46,142
+Put in the numbers, and out comes a bending radius of two point eight kilometers.
+
+320
+00:22:46,142 --> 00:22:49,653
+The strength of your magnets sets the size of your machine.
+
+321
+00:22:50,667 --> 00:22:56,069
+And each lap only adds about half a million electron volts. But at eleven thousand
+
+322
+00:22:56,069 --> 00:22:59,429
+laps a second, you reach the top in twenty minutes.
+
+323
+00:23:00,233 --> 00:23:05,758
+You might wonder, why protons? Electrons are much easier to make. But whenever you
+
+324
+00:23:05,758 --> 00:23:11,283
+bend a charge, it radiates light. For these protons, it's barely a whisper. For an
+
+325
+00:23:11,283 --> 00:23:16,605
+electron with the same energy, in the same ring, it would be ten trillion times
+
+326
+00:23:16,605 --> 00:23:17,009
+worse.
+
+327
+00:23:17,009 --> 00:23:22,272
+The machine that used to live in this tunnel did use electrons. At a sixtieth of the
+
+328
+00:23:22,272 --> 00:23:27,284
+energy, they were already losing about three percent of it, on every single lap.
+
+329
+00:23:28,900 --> 00:23:34,626
+By now, each beam carries as much energy as a four hundred ton train, at a hundred
+
+330
+00:23:34,626 --> 00:23:36,650
+and sixty kilometers an hour.
+
+331
+00:23:36,650 --> 00:23:41,702
+And the magnets around it are so cold, that a few thousandths of a joule in the
+
+332
+00:23:41,702 --> 00:23:46,369
+wrong place can stop them superconducting. So nothing's allowed to stray.
+
+333
+00:23:46,369 --> 00:23:51,444
+Blocks of carbon close in around the beam, leaving a gap of a few millimeters, and
+
+334
+00:23:51,444 --> 00:23:53,425
+shave off anything that wanders.
+
+335
+00:23:54,733 --> 00:24:00,135
+And if anything looks wrong, a set of kickers fires, and throws out the entire beam,
+
+336
+00:24:00,135 --> 00:24:01,099
+within one lap.
+
+337
+00:24:01,099 --> 00:24:06,258
+It's swept across a big block of graphite, in a curl, so that no single spot has to
+
+338
+00:24:06,258 --> 00:24:07,004
+take it all.
+
+339
+00:24:08,717 --> 00:24:14,055
+So, why go to all this trouble with two beams? Well, smash one into something at
+
+340
+00:24:14,055 --> 00:24:18,927
+rest, and most of the energy is wasted, just carrying the debris forward.
+
+341
+00:24:18,927 --> 00:24:24,227
+Collide two beams head on, and all of it is available. For the LHC, that's a factor
+
+342
+00:24:24,227 --> 00:24:25,696
+of more than a hundred.
+
+343
+00:24:26,900 --> 00:24:32,352
+But protons are tiny, and a bunch is mostly empty space. A hundred billion of them
+
+344
+00:24:32,352 --> 00:24:37,538
+meet a hundred billion coming the other way, and almost all of them just miss.
+
+345
+00:24:37,538 --> 00:24:43,066
+So right before the crossing, very strong lenses squeeze the beams down to about ten
+
+346
+00:24:43,066 --> 00:24:46,356
+microns. That's several times thinner than a hair.
+
+347
+00:24:46,356 --> 00:24:51,890
+And even then, out of all those protons, only around fifty pairs collide. The rest
+
+348
+00:24:51,890 --> 00:24:54,117
+carry on, and try again next lap.
+
+349
+00:24:55,033 --> 00:25:00,081
+The number that counts is called luminosity. The collision rate goes up with the
+
+350
+00:25:00,081 --> 00:25:05,191
+protons in each bunch, once for each beam. It goes up with the number of bunches.
+
+351
+00:25:05,191 --> 00:25:07,904
+And it goes up, when the spot gets smaller.
+
+352
+00:25:07,904 --> 00:25:12,843
+And now you can see the bind. Everything in this formula that gives you more
+
+353
+00:25:12,843 --> 00:25:18,302
+collisions, also makes the beam push harder on itself. Space charge, wakes, electron
+
+354
+00:25:18,302 --> 00:25:21,486
+clouds. They're all the price of this one number.
+
+355
+00:25:22,700 --> 00:25:28,233
+There's one last twist. Every bunch is followed by another, just seven and a half
+
+356
+00:25:28,233 --> 00:25:33,561
+meters behind. So the beams have to cross at a slight angle, or they'd meet in
+
+357
+00:25:33,561 --> 00:25:34,723
+dozens of places.
+
+358
+00:25:34,723 --> 00:25:39,901
+And where they do meet, each beam acts as a lens for the other. Not a clean lens,
+
+359
+00:25:39,901 --> 00:25:45,270
+either. So even here, at the very end, it all comes back to the tune, and to staying
+
+360
+00:25:45,270 --> 00:25:46,996
+inside that gap in the web.
+
+361
+00:25:48,700 --> 00:25:54,113
+But when two protons do meet head on, energy can turn into mass. Particles appear
+
+362
+00:25:54,113 --> 00:25:55,850
+that weren't there before.
+
+363
+00:25:55,850 --> 00:25:59,101
+That's how, in twenty twelve, we found the Higgs boson.
+
+364
+00:26:01,217 --> 00:26:06,529
+So that's the journey. A bottle of hydrogen. A straight line, and four rings.
+
+365
+00:26:06,529 --> 00:26:10,298
+Fields that push, fields that bend, and fields that focus.
+
+366
+00:26:11,300 --> 00:26:16,633
+But the hard part was never pushing a particle. It was keeping hundreds of trillions
+
+367
+00:26:16,633 --> 00:26:21,331
+of them, each one slightly off, together for hundreds of millions of laps.
+
+368
+00:26:21,331 --> 00:26:26,325
+And the answer wasn't to demand perfection. It was to arrange the forces, so that
+
+369
+00:26:26,325 --> 00:26:28,052
+the mistakes fix themselves.
